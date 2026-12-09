@@ -1,36 +1,25 @@
-* {
-  /* This keeps element sizes easy to control */
-  box-sizing: border-box;
-  margin: 0;
-  padding: 0;
-}
+* { box-sizing: border-box; margin: 0; padding: 0; }
 
 body {
-  /* These are the default font and colors for the whole page */
   font-family: Arial, sans-serif;
-  background-color: #f8f7fc;
+  background: #f8f7fc;
   color: #151522;
 }
 
-/* Put the sidebar and the dashboard next to each other */
-.layout {
-  display: flex;
-  min-height: 100vh;
-}
+/* sidebar and main area side by side */
+.layout { display: flex; min-height: 100vh; }
 
 .sidebar {
-  /* The sidebar uses a dark color so it stands out from the page */
   width: 220px;
-  background-color: #1f1646;
-  color: #ffffff;
+  background: #1f1646;
+  color: #fff;
   padding: 24px 16px;
   display: flex;
   flex-direction: column;
-  justify-content: space-between;
+  justify-content: space-between; /* logo/menu on top, logout at the bottom */
 }
 
 .logo {
-  /* Keep the logo image and its name on the same line */
   display: flex;
   align-items: center;
   gap: 10px;
@@ -39,23 +28,13 @@ body {
   margin-bottom: 28px;
   padding: 0 8px;
 }
+.logo img { width: 30px; height: auto; }
 
-.logo img {
-  width: 30px;
-  height: auto;
-}
+.menu { display: flex; flex-direction: column; gap: 8px; margin-bottom: auto; }
 
-.menu {
-  /* Stack all menu links from top to bottom */
-  display: flex;
-  flex-direction: column;
-  gap: 8px;
-  margin-bottom: auto;
-}
-
+/* menu links and logout share the same look */
 .menu a,
 .logout {
-  /* Give every link the same spacing and text style */
   display: flex;
   align-items: center;
   gap: 12px;
@@ -65,82 +44,50 @@ body {
   border-radius: 10px;
   font-size: 14px;
 }
+.menu a img { width: 18px; height: 18px; object-fit: contain; }
 
-.menu a img {
-  width: 18px;
-  height: 18px;
-  object-fit: contain;
-}
-
-.menu a.active {
-  /* Highlight the page that the user is currently viewing */
-  background-color: #6738d9;
-  color: #ffffff;
-  font-weight: bold;
-}
+.menu a.active { background: #6738d9; color: #fff; font-weight: bold; }
 
 .logout {
-  /* Separate the logout link from the other menu links */
   border-top: 1px solid rgba(255, 255, 255, 0.12);
   border-radius: 0;
   padding-top: 18px;
   margin-top: 20px;
 }
 
-/* Keep the top bar and main content inside the remaining page space */
-.main-area {
-  flex: 1;
-  display: flex;
-  flex-direction: column;
-}
+/* right side */
+.main-area { flex: 1; display: flex; flex-direction: column; }
 
 .topbar {
-  /* Place the page title on the left and user details on the right */
-  background-color: #ffffff;
+  background: #fff;
   padding: 16px 28px;
   display: flex;
   justify-content: space-between;
   align-items: center;
   border-bottom: 1px solid #eceaf4;
 }
-
-.topbar h1 {
-  font-size: 22px;
-}
+.topbar h1 { font-size: 22px; }
 
 .user-box {
-  /* Keep the notification icon, photo, and name in one row */
   display: flex;
   align-items: center;
   gap: 12px;
   font-size: 14px;
   font-weight: bold;
 }
-
-.bell {
-  width: 22px;
-  height: 22px;
-  object-fit: contain;
-}
-
-.avatar {
-  width: 34px;
-  height: 34px;
-  border-radius: 50%;
-  object-fit: cover;
-}
+.bell { width: 22px; height: 22px; object-fit: contain; }
+.avatar { width: 34px; height: 34px; border-radius: 50%; object-fit: cover; }
 
 .content {
-  /* Add space around the dashboard sections */
   padding: 24px 28px;
   display: flex;
   flex-direction: column;
   gap: 20px;
 }
 
-/* The banner welcomes the student at the top of the dashboard */
+/* banner */
 .banner {
-  background-color: #ece6fc;
+  background: #ece6fc;
   border-radius: 14px;
   padding: 22px 28px;
   display: flex;
@@ -148,25 +95,11 @@ body {
   align-items: center;
   gap: 20px;
 }
+.banner h2 { font-size: 24px; margin-bottom: 8px; }
+.banner p { color: #4f4c63; font-size: 14px; }
+.banner-img { width: 220px; max-width: 100%; height: auto; }
 
-.banner h2 {
-  font-size: 24px;
-  margin-bottom: 8px;
-}
-
-.banner p {
-  color: #4f4c63;
-  font-size: 14px;
-}
-
-.banner-img {
-  /* The image shrinks if the screen is smaller than the set width */
-  width: 220px;
-  max-width: 100%;
-  height: auto;
-}
-
-/* Show the four summary cards in one row on large screens */
+/* stat cards */
 .stats-grid {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
@@ -174,37 +107,23 @@ body {
 }
 
 .stat-card {
-  /* Center each icon and its number inside the card */
   border-radius: 12px;
   padding: 16px;
   display: flex;
   align-items: center;
   gap: 12px;
 }
+.stat-card img { width: 34px; height: 34px; object-fit: contain; }
+.stat-card strong { font-size: 20px; display: block; }
+.stat-card p { font-size: 13px; color: #555366; }
 
-.stat-card img {
-  width: 34px;
-  height: 34px;
-  object-fit: contain;
-}
+/* a different light colour for each card */
+.purple-bg { background: #ebe4fc; }
+.green-bg  { background: #e4f7ea; }
+.yellow-bg { background: #fcf4d9; }
+.pink-bg   { background: #fce5eb; }
 
-.stat-card strong {
-  font-size: 20px;
-  display: block;
-}
-
-.stat-card p {
-  font-size: 13px;
-  color: #555366;
-}
-
-/* Use a different light background for each type of information */
-.purple-bg { background-color: #ebe4fc; }
-.green-bg  { background-color: #e4f7ea; }
-.yellow-bg { background-color: #fcf4d9; }
-.pink-bg   { background-color: #fce5eb; }
-
-/* Place the course and assignment panels side by side */
+/* courses + assignments */
 .bottom-grid {
   display: grid;
   grid-template-columns: 1fr 1fr;
@@ -212,21 +131,15 @@ body {
 }
 
 .panel {
-  /* A white panel keeps each group of information easy to read */
-  background-color: #ffffff;
+  background: #fff;
   border: 1px solid #eae7f3;
   border-radius: 14px;
   padding: 20px;
 }
-
-.panel h2 {
-  font-size: 17px;
-  margin-bottom: 16px;
-}
+.panel h2 { font-size: 17px; margin-bottom: 16px; }
 
 .course-item,
 .assign-item {
-  /* Each list item keeps its icon, text, and extra details aligned */
   display: flex;
   align-items: center;
   gap: 12px;
@@ -234,12 +147,11 @@ body {
 }
 
 .badge {
-  /* All course icons use the same size and shape */
   width: 38px;
   height: 38px;
   border-radius: 10px;
-  background-color: #6738d9;
-  color: #ffffff;
+  background: #6738d9;
+  color: #fff;
   font-weight: bold;
   font-size: 13px;
   display: flex;
@@ -247,61 +159,37 @@ body {
   justify-content: center;
 }
 
+/* flex: 1 makes the text take all the free space in the row */
 .course-info,
-.assign-info {
-  /* Let the text use the empty space between the icon and progress */
-  flex: 1;
-}
+.assign-info { flex: 1; }
 
 .course-info h3,
-.assign-info h3 {
-  font-size: 14px;
-}
+.assign-info h3 { font-size: 14px; }
 
 .course-info p,
-.assign-info p {
-  font-size: 12px;
-  color: #6b687d;
-}
+.assign-info p { font-size: 12px; color: #6b687d; }
 
-.progress-wrap {
-  /* Keep the percentage and progress bar at a fixed width */
-  width: 110px;
-  text-align: right;
-  font-size: 12px;
-  font-weight: bold;
-}
+.progress-wrap { width: 110px; text-align: right; font-size: 12px; font-weight: bold; }
 
 .bar {
-  /* This is the empty part of the progress bar */
   width: 100%;
   height: 6px;
-  background-color: #e7e3f5;
+  background: #e7e3f5;
   border-radius: 99px;
   margin-top: 4px;
   overflow: hidden;
 }
+.fill { height: 100%; background: #6738d9; }
 
-.fill {
-  /* The w-70, w-80, and w-85 classes set the completed amount */
-  height: 100%;
-  background-color: #6738d9;
-}
-
+/* how full each bar is */
 .w-80 { width: 80%; }
 .w-70 { width: 70%; }
 .w-85 { width: 85%; }
 
-.assign-item img {
-  /* Assignment icons stay small so they do not push the text away */
-  width: 28px;
-  height: 28px;
-  object-fit: contain;
-}
+.assign-item img { width: 28px; height: 28px; object-fit: contain; }
 
 .status {
-  /* This label shows that the assignment is still waiting to be done */
-  background-color: #ffe6ec;
+  background: #ffe6ec;
   color: #d62858;
   font-size: 12px;
   font-weight: bold;
@@ -309,36 +197,16 @@ body {
   border-radius: 8px;
 }
 
-/* Change the layout when the screen becomes smaller */
+/* tablets */
 @media (max-width: 900px) {
-  /* Use two card columns on medium-sized screens */
-  .stats-grid {
-    grid-template-columns: repeat(2, 1fr);
-  }
-
-  .bottom-grid {
-    /* Stack the panels so each one has enough space */
-    grid-template-columns: 1fr;
-  }
-
-  .banner {
-    flex-direction: column;
-    text-align: center;
-  }
+  .stats-grid { grid-template-columns: repeat(2, 1fr); }
+  .bottom-grid { grid-template-columns: 1fr; }  /* stack the two panels */
+  .banner { flex-direction: column; text-align: center; }
 }
 
+/* phones */
 @media (max-width: 650px) {
-  /* On small screens, place the sidebar above the content */
-  .layout {
-    flex-direction: column;
-  }
-
-  .sidebar {
-    width: 100%;
-  }
-
-  .stats-grid {
-    /* Show one summary card per row on a phone */
-    grid-template-columns: 1fr;
-  }
+  .layout { flex-direction: column; }  /* sidebar goes on top */
+  .sidebar { width: 100%; }
+  .stats-grid { grid-template-columns: 1fr; }
 }

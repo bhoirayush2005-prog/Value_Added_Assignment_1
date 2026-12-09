@@ -1,82 +1,78 @@
-<!-- DEFINE THE STRUCTURE OF THE HTML DOCUMENT -->
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <!-- These settings make the page work correctly on phones and computers -->
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Student Portal</title>
-  <!-- This file connects the HTML to the CSS design file -->
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-  <!-- The page has two main parts: a sidebar and the dashboard -->
+  <!-- sidebar on the left, everything else on the right -->
   <div class="layout">
-    <!-- The sidebar contains the logo, menu links, and logout link -->
+
     <aside class="sidebar">
       <div class="logo">
         <img src="../../../Task 2/Assets/17.png" alt="Student Portal logo">
         <span>Student Portal</span>
       </div>
 
-      <!-- These links help the user move to different dashboard sections -->
       <nav class="menu">
         <a href="#" class="active">
-          <img src="../../../Task 2/Assets/13.png" alt="" aria-hidden="true">
+          <img src="../../../Task 2/Assets/13.png" alt="">
           <span>Dashboard</span>
         </a>
         <a href="#assignments">
-          <img src="../../../Task 2/Assets/12.png" alt="" aria-hidden="true">
+          <img src="../../../Task 2/Assets/12.png" alt="">
           <span>Assignments</span>
         </a>
         <a href="#courses">
-          <img src="../../../Task 2/Assets/11.png" alt="" aria-hidden="true">
+          <img src="../../../Task 2/Assets/11.png" alt="">
           <span>Courses</span>
         </a>
         <a href="#progress">
-          <img src="../../../Task 2/Assets/10.png" alt="" aria-hidden="true">
+          <img src="../../../Task 2/Assets/10.png" alt="">
           <span>Progress</span>
         </a>
         <a href="#profile">
-          <img src="../../../Task 2/Assets/09.png" alt="" aria-hidden="true">
+          <img src="../../../Task 2/Assets/09.png" alt="">
           <span>Profile</span>
         </a>
       </nav>
 
       <a href="#logout" class="logout">
-        <img src="../../../Task 2/Assets/08.png" alt="" aria-hidden="true" width="24" height="24">
+        <img src="../../../Task 2/Assets/08.png" alt="" width="24" height="24">
         <span>Logout</span>
       </a>
     </aside>
 
-    <!-- The main area contains the heading and all dashboard information -->
     <div class="main-area">
-      <!-- The top bar shows the page name and the student's account details -->
+
+      <!-- top bar: page title + user info -->
       <header class="topbar">
         <h1>Dashboard</h1>
         <div class="user-box">
           <img src="../../../Task 2/Assets/16.png" alt="Notifications" class="bell">
-          <img src="../../../Task 2/Assets/15.png" alt="Ayush Bhoir" class="avatar">
+          <img src="../../../Task 2/Assets/15.png" alt="" class="avatar">
           <span>Ayush Bhoir ▾</span>
         </div>
       </header>
 
       <main class="content">
-        <!-- This banner welcomes the student and explains what to do next -->
+
+        <!-- welcome banner -->
         <section class="banner">
           <div class="banner-text">
-            <h2>Welcome Back, Ayush Bhoir! </h2>
+            <h2>Welcome Back, Ayush Bhoir!</h2>
             <p>Continue your learning journey and complete your pending assignments.</p>
           </div>
           <img src="../../../Task 2/Assets/18.png" alt="Study illustration" class="banner-img">
         </section>
 
-        <!-- These cards give a quick view of the student's main numbers -->
+        <!-- 4 small stat cards, only the colour class changes -->
         <section class="stats-grid">
-          <!-- Each card has an icon, a number, and a short label -->
           <div class="stat-card purple-bg">
-            <img src="../../../Task 2/Assets/04.png" alt="" aria-hidden="true">
+            <img src="../../../Task 2/Assets/04.png" alt="">
             <div>
               <strong>3</strong>
               <p>Courses</p>
@@ -84,7 +80,7 @@
           </div>
 
           <div class="stat-card green-bg">
-            <img src="../../../Task 2/Assets/03.png" alt="" aria-hidden="true">
+            <img src="../../../Task 2/Assets/03.png" alt="">
             <div>
               <strong>12</strong>
               <p>Assignments</p>
@@ -92,7 +88,7 @@
           </div>
 
           <div class="stat-card yellow-bg">
-            <img src="../../../Task 2/Assets/02.png" alt="" aria-hidden="true">
+            <img src="../../../Task 2/Assets/02.png" alt="">
             <div>
               <strong>78%</strong>
               <p>Progress</p>
@@ -100,7 +96,7 @@
           </div>
 
           <div class="stat-card pink-bg">
-            <img src="../../../Task 2/Assets/01.png" alt="" aria-hidden="true">
+            <img src="../../../Task 2/Assets/01.png" alt="">
             <div>
               <strong>5</strong>
               <p>Due This Week</p>
@@ -108,12 +104,12 @@
           </div>
         </section>
 
-        <!-- The bottom part shows courses on the left and assignments on the right -->
-        <section class="bottom-grid">
+        <!-- courses on the left, assignments on the right -->
+        <div class="bottom-grid">
+
           <section class="panel" id="courses">
             <h2>Your Courses</h2>
 
-            <!-- Each course shows its name, details, and progress -->
             <div class="course-item">
               <div class="badge">
                 <img src="../../../Task 2/Assets/07.png" alt="Web Development icon" width="37" height="37">
@@ -123,8 +119,8 @@
                 <p>HTML, CSS, JavaScript</p>
               </div>
               <div class="progress-wrap">
-                <!-- The w-80 CSS class makes this bar 80% wide -->
                 <span>80%</span>
+                <!-- w-80 sets the bar to 80% wide -->
                 <div class="bar"><div class="fill w-80"></div></div>
               </div>
             </div>
@@ -138,7 +134,6 @@
                 <p>Basics to Advanced</p>
               </div>
               <div class="progress-wrap">
-                <!-- Update the text and CSS class when the progress changes -->
                 <span>70%</span>
                 <div class="bar"><div class="fill w-70"></div></div>
               </div>
@@ -153,7 +148,6 @@
                 <p>SQL, Normalization, Queries</p>
               </div>
               <div class="progress-wrap">
-                <!-- The w-85 class makes this progress bar 85% wide -->
                 <span>85%</span>
                 <div class="bar"><div class="fill w-85"></div></div>
               </div>
@@ -163,10 +157,9 @@
           <section class="panel" id="assignments">
             <h2>Upcoming Assignments</h2>
 
-            <!-- The status shows that this assignment still needs to be completed -->
-            <!-- Copy this block when you want to add another assignment -->
+            <!-- same block repeated for each assignment -->
             <div class="assign-item">
-              <img src="../../../Task 2/Assets/14.png" alt="" aria-hidden="true">
+              <img src="../../../Task 2/Assets/14.png" alt="">
               <div class="assign-info">
                 <h3>Create a Responsive Landing Page</h3>
                 <p>Due: 20 Nov 2026</p>
@@ -175,7 +168,7 @@
             </div>
 
             <div class="assign-item">
-              <img src="../../../Task 2/Assets/14.png" alt="" aria-hidden="true">
+              <img src="../../../Task 2/Assets/14.png" alt="">
               <div class="assign-info">
                 <h3>Array Problem Set</h3>
                 <p>Due: 24 Nov 2026</p>
@@ -184,7 +177,7 @@
             </div>
 
             <div class="assign-item">
-              <img src="../../../Task 2/Assets/14.png" alt="" aria-hidden="true">
+              <img src="../../../Task 2/Assets/14.png" alt="">
               <div class="assign-info">
                 <h3>DBMS SQL Queries</h3>
                 <p>Due: 27 Nov 2026</p>
@@ -192,7 +185,8 @@
               <span class="status">Pending</span>
             </div>
           </section>
-        </section>
+
+        </div>
       </main>
     </div>
   </div>
